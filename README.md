@@ -6,7 +6,7 @@
 
 **Ret elevopgaver på din egen pc**
 
-<a href="https://github.com/RaukRae/RetteRummet/releases/latest"><img src="billeder/download.svg" width="300" alt="Download til Windows"></a>
+<a href="https://github.com/RaukRae/RetteRummet/releases/latest/download/RetteRummet-Setup.exe"><img src="billeder/download.svg" width="300" alt="Download til Windows"></a>
 
 Til Windows · På dansk · Elevdata bliver på din pc
 
@@ -36,11 +36,11 @@ Læg opgaverne i mapper, og søg på elev, opgave eller filnavn.
 
 ## Installér
 
-1. Klik på **Download til Windows**, og hent `RetteRummet-Setup-….exe` under **Assets**.
-2. Kør filen. Viser Windows en advarsel om ukendt udgiver, skal du vælge **Flere oplysninger** og **Kør alligevel**.
+1. Klik på **Download til Windows** øverst på siden.
+2. Kør `RetteRummet-Setup.exe`. Viser Windows en advarsel om ukendt udgiver, skal du vælge **Flere oplysninger** og **Kør alligevel**.
 3. Programmet viser en gendannelseskode, første gang det starter. Gem den et andet sted end på pc'en.
 
-Programmet siger selv til, når der er en ny version.
+Programmet siger selv til, når der er en ny version. Se, hvad der er nyt, under [udgivelser](https://github.com/RaukRae/RetteRummet/releases).
 
 ## Dine data
 
